@@ -1,0 +1,12 @@
+[
+    {
+        "repository": "vendor_nubia_tiro",
+        "target_path": "vendor/nubia/tiro",
+        "branch": "bka"
+    },
+    {
+        "repository": "device_nubia_sm8650-common",
+        "target_path": "device/nubia/sm8650-common",
+        "branch": "bka"
+    }
+]
